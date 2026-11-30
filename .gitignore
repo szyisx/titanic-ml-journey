@@ -11,4 +11,3 @@ kaggle.json
 *.zip
 
 # Kaggle datasets
-data/*.csv

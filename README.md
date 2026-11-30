@@ -49,3 +49,10 @@ python create_submission.py
 Скрипт читает `data/train.csv` и `data/test.csv`, обучает CatBoost на всех размеченных данных и сохраняет `submission.csv` (418 строк, колонки `PassengerId`, `Survived`).
 
 **Датасет:** [Kaggle Titanic](https://www.kaggle.com/competitions/titanic). Целевая переменная `Survived`. `test.csv` не содержит ответов; реальный Kaggle score появится только после загрузки решения.
+
+
+## Dataset
+
+[Kaggle — Titanic: Machine Learning from Disaster](https://www.kaggle.com/competitions/titanic/data)
+
+The repository includes the original `train.csv` and `test.csv` datasets for reproducibility.
