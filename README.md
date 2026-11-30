@@ -56,3 +56,14 @@ python create_submission.py
 [Kaggle — Titanic: Machine Learning from Disaster](https://www.kaggle.com/competitions/titanic/data)
 
 The repository includes the original `train.csv` and `test.csv` datasets for reproducibility.
+
+## Kaggle Result
+
+- Competition: Titanic — Machine Learning from Disaster
+- Final model: CatBoost + Title
+- Holdout Accuracy: 0.8324
+- Holdout LogLoss: 0.4293
+- Kaggle Public Score (Accuracy): **0.77511**
+
+The difference between local validation and Kaggle results
+highlights the importance of evaluating generalization on unseen data.
