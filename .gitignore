@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+catboost_info/
+.env
+.env.*
+!.env.example
+kaggle.json
+*.zip
+
+# Kaggle datasets
+data/*.csv
